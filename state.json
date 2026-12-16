@@ -1,16 +1,9 @@
 {
   "last_errors": [],
-  "last_run": "2026-12-15T13:06:16+00:00",
+  "last_run": "2026-12-16T06:28:55+00:00",
   "run_count": 8,
   "seen": {
     "visagrader|Chennai|Biometrics|H-1B|1/1/2027|1": "2026-12-14T16:50:20+00:00",
-    "visagrader|Chennai|Biometrics|H-1B|1/15/2027|1": "2026-12-14T16:50:20+00:00",
-    "visagrader|Chennai|Biometrics|H-1B|1/4/2027|1": "2026-12-14T16:50:20+00:00",
-    "visagrader|Chennai|Biometrics|H-1B|1/8/2027|1": "2026-12-14T16:50:20+00:00",
-    "visagrader|Chennai|Biometrics|H-1B|12/18/2026|1": "2026-12-14T16:50:20+00:00",
-    "visagrader|Chennai|Biometrics|H-1B|12/21/2026|1": "2026-12-14T16:50:20+00:00",
-    "visagrader|Chennai|Biometrics|H-1B|12/25/2026|1": "2026-12-14T16:50:20+00:00",
-    "visagrader|Chennai|Biometrics|H-1B|12/28/2026|1": "2026-12-14T16:50:20+00:00",
     "visagrader|Hyderabad|Interview|H-1B|4/30/2027|3": "2026-11-01T00:15:14+00:00",
     "visagrader|Hyderabad|Interview|H-1B|5/12/2027|3": "2026-11-13T01:46:31+00:00",
     "visagrader|Hyderabad|Interview|H-1B|5/23/2027|3": "2026-11-24T00:08:41+00:00"
